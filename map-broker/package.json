@@ -1,0 +1,21 @@
+{
+  "name": "map-broker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "单机持久化消息代理：分流域、按条保留、跨流前置、订阅独立推进、不可交付结果",
+  "main": "dist/src/main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node --no-warnings dist/src/main.js",
+    "seed": "node --no-warnings dist/src/seed.js",
+    "test": "tsc -p tsconfig.json && node --no-warnings dist/test/run-tests.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.6.3"
+  }
+}
